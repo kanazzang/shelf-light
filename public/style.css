@@ -1,0 +1,38 @@
+:root { --night:#14171a; --rail:#f1f0e8; --ink:#17191b; --tag:#ffd91a; --red:#c9241c; --dim:#9aa09f; }
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; background:var(--night); color:var(--rail); font:16px/1.55 "Apple SD Gothic Neo","Malgun Gothic",sans-serif; word-break:keep-all }
+header,main { max-width:640px; margin:0 auto; padding:0 20px }
+header { padding-top:18px } .mark { font-weight:800; border-bottom:3px solid var(--tag); padding-bottom:3px }
+h1 { font-size:clamp(28px,8.8vw,52px); line-height:1.22; letter-spacing:-.035em; margin:56px 0 36px; font-weight:800 }
+#photo { position:absolute; width:1px; height:1px; opacity:0 }
+.shoot { display:block; background:var(--tag); color:var(--ink); font-size:24px; font-weight:800; text-align:center; padding:24px; cursor:pointer }
+#photo:focus-visible + .plain, button:focus-visible, summary:focus-visible, .shoot:focus-within { outline:3px solid #fff; outline-offset:3px }
+button { font:inherit; min-height:52px; cursor:pointer; border:0; padding:0 18px }
+.plain { background:none; color:var(--rail); text-decoration:underline; text-underline-offset:5px; padding:0; margin-top:14px }
+.fine { color:var(--dim); font-size:14px; margin:20px 0 }
+#status { font-size:20px; font-weight:700; margin:48px 0 }
+#partial { background:var(--red); color:#fff; padding:10px 14px; margin:20px 0 12px; font-size:15px }
+#result { padding-top:16px }
+canvas { display:block; width:calc(100% + 40px); margin:0 -20px; cursor:pointer }
+.rail { background:var(--rail); margin:0 -20px; padding:16px 20px 18px; color:var(--ink) }
+#tag { background:var(--tag); padding:14px 18px 16px; border-bottom:4px solid var(--ink) }
+#tag p { margin:0 } #tag-top { font-size:14px; font-weight:700 }
+#tag h2 { margin:2px 0 6px; font-size:38px; line-height:1.15; letter-spacing:-.03em }
+.acts { display:grid; grid-template-columns:1fr 2fr; gap:10px; margin-top:12px }
+.acts button { background:#dcdacd; color:var(--ink); font-weight:700 } .acts .strong { background:var(--ink); color:#fff }
+.acts button:disabled { opacity:.45; cursor:default }
+#count { font-size:21px; font-weight:700; line-height:1.45; margin:26px 0 }
+summary { cursor:pointer; padding:10px 0; font-weight:700 }
+ul { list-style:none; margin:0; padding:0 } li { display:flex; justify-content:space-between; gap:16px; border-top:1px solid #363b3e; padding:11px 0 }
+li span:last-child { color:var(--dim); text-align:right } li.lit span { color:var(--tag) }
+#log { border-top:3px solid var(--rail); margin:36px 0 60px } #log h2 { font-size:20px }
+a { color:inherit; text-underline-offset:4px } header a.mark { text-decoration:none }
+a.shoot { text-decoration:none; margin:40px 0 20px }
+.sheet { margin:28px 0; padding:22px 22px 26px; border-bottom:5px solid var(--rail) } .sheet p { margin:0 }
+.sheet h1 { margin:6px 0 14px; font-size:clamp(44px,14vw,76px); line-height:1.08 }
+.sheet.on { background:var(--tag); color:var(--ink) } .sheet.off { background:#24292d; color:var(--rail) }
+h1.page { margin:44px 0 18px } main h2 { font-size:21px; line-height:1.4; margin:40px 0 10px } #tag h2 { margin:2px 0 6px; font-size:38px; line-height:1.15 }
+.say { font-size:18px } .names { display:flex; flex-wrap:wrap; gap:10px 18px; font-size:20px; font-weight:700; margin:0 0 18px }
+.names a { color:var(--tag) } #week { border-top:3px solid var(--rail); margin:48px 0 60px; padding-top:4px }
+.stack li { display:block } .stack li span:last-child { display:block; text-align:left; margin-top:3px }

@@ -1,0 +1,23 @@
+# GenRank의 새 주 자료가 나오면 사이트를 다시 배포한다 (일요일 03:17, 09:17, 월요일 09:17 한국 시간)
+name: weekly-refresh
+on:
+  schedule:
+    - cron: "17 18 * * 6"
+    - cron: "17 0 * * 0,1"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    if: vars.SITE_URL != ''
+    steps:
+      - name: 새 주가 아직 반영되지 않았으면 다시 배포
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          DEPLOY_HOOK_URL: ${{ secrets.DEPLOY_HOOK_URL }}
+        run: |
+          export TZ=Asia/Seoul
+          week=$(date -d "-$(date +%w) days" +%F)
+          live=$(curl -fsS "${SITE_URL%/}/week.json" | jq -r .weekStart)
+          echo "이번 주 $week, 사이트 $live"
+          if [ "$week" != "$live" ]; then curl -fsS -X POST -o /dev/null "$DEPLOY_HOOK_URL"; fi

@@ -1,0 +1,12 @@
+{ "width": 1200, "height": 900, "products": [
+ {"name":"새우깡","variant":"","kind":"과자","sure":true,"x1":40,"y1":70,"x2":230,"y2":400,"color":"#d9552c"},
+ {"name":"맛동산","variant":"","kind":"과자","sure":true,"x1":260,"y1":100,"x2":440,"y2":400,"color":"#c98a1b"},
+ {"name":"포카칩","variant":"오리지널","kind":"과자","sure":true,"x1":470,"y1":60,"x2":670,"y2":400,"color":"#2d62a8"},
+ {"name":"홈런볼","variant":"초코","kind":"과자","sure":true,"x1":700,"y1":150,"x2":900,"y2":400,"color":"#7a4326"},
+ {"name":"먹태깡","variant":"","kind":"과자","sure":true,"x1":930,"y1":80,"x2":1150,"y2":400,"color":"#3f7a52"},
+ {"name":"신라면","variant":"","kind":"라면·간편식","sure":true,"x1":40,"y1":560,"x2":260,"y2":810,"color":"#b7202a"},
+ {"name":"스낵면","variant":"","kind":"라면·간편식","sure":true,"x1":290,"y1":560,"x2":500,"y2":810,"color":"#d8a313"},
+ {"name":"짜파게티","variant":"","kind":"라면·간편식","sure":true,"x1":530,"y1":560,"x2":740,"y2":810,"color":"#4b5a2a"},
+ {"name":"글자가 가려진 제품","variant":"","kind":"라면·간편식","sure":false,"x1":770,"y1":560,"x2":930,"y2":810,"color":"#85807a"},
+ {"name":"열라면","variant":"","kind":"라면·간편식","sure":true,"x1":960,"y1":560,"x2":1150,"y2":810,"color":"#e06a1e"}
+] }

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>불 켜진 칸: AI가 부르지 않은 과자 찾기</title>
+<meta name="description" content="편의점 진열대를 찍으면 AI 6곳의 이번 주 추천 답변에 나오지 않은 제품에만 불이 켜집니다.">
+<link rel="canonical" href="{{SITE}}/">
+<meta property="og:title" content="불 켜진 칸: AI가 부르지 않은 과자 찾기">
+<meta property="og:description" content="진열대를 찍으면 이번 주 AI가 안 부른 과자에 불이 켜집니다.">
+<meta property="og:image" content="{{SITE}}/cards/index.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><span class="mark">불 켜진 칸</span></header>
+<main>
+  <section id="start">
+    <h1>진열대를 찍으면,<br>이번 주 AI가 안 부른<br>과자에 불이 켜집니다</h1>
+    <label class="shoot" for="photo">진열대 찍기</label>
+    <input id="photo" type="file" accept="image/*" capture="environment">
+    <button id="demo" class="plain" type="button">그림 진열대로 먼저 보기</button>
+    <p class="fine">사진은 제품 이름을 읽는 데만 쓰고 이 서버에 저장하지 않습니다. 이름을 읽으려고 Anthropic의 Claude로 보냅니다.</p>
+  </section>
+  <p id="status" role="status" hidden></p>
+  <section id="result" hidden>
+    <p id="partial" hidden>시험 자료입니다. 상위 이름 일부만 들어 있어 불이 켜져도 실제로 안 불렸다는 뜻이 아닙니다.</p>
+    <canvas id="shelf" aria-hidden="true"></canvas>
+    <div class="rail">
+      <article id="tag" aria-live="polite">
+        <p id="tag-top"></p><h2 id="tag-name"></h2><p id="tag-why"></p>
+      </article>
+      <div class="acts">
+        <button id="next" type="button">다른 칸</button>
+        <button id="took" type="button" class="strong">이걸로 집었어요</button>
+      </div>
+    </div>
+    <p id="count"></p>
+    <details><summary>읽은 제품 모두 보기</summary><ul id="all"></ul></details>
+    <p class="fine" id="source"></p>
+    <button id="again" class="plain" type="button">다른 진열대 찍기</button>
+  </section>
+  <section id="log" hidden><h2>집어 본 것</h2><ul id="log-list"></ul></section>
+<!--week-->
+</main>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

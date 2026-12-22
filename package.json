@@ -1,0 +1,22 @@
+{
+  "name": "shelf-light",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env server.js",
+    "data": "node --env-file-if-exists=.env scripts/fetch-genrank.mjs",
+    "build": "npm run data && npm run cards",
+    "cards": "node scripts/make-cards.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
